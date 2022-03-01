@@ -7,3 +7,6 @@ Hola mundo
  1. los hashes
  2. los issues 
  3. y cada una de las características de hithub
+
+### Para mayor información.
+Escríbame aquí
