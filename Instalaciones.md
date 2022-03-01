@@ -1,4 +1,5 @@
-### instalaciones
+### Instaciones a seguir
+
 1. Clonar proyecto
 2. instalar las dependencias
 npm  install
